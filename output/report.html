@@ -45,20 +45,32 @@ main{max-width:960px;margin:24px auto;padding:0 20px}
   <p>消費者行動系ジャーナル 新着論文要約ダッシュボード</p>
   <div class="meta">
     <span>📄 累計 300 件</span>
-    <span>🆕 今回 0 件</span>
+    <span>🆕 今回 1 件</span>
     <span>🔍 KWマッチ 229 件</span>
-    <span>🕐 2026年12月19日 01:32</span>
+    <span>🕐 2026年12月19日 23:01</span>
   </div>
 </header>
-<div class="tab-bar"><button class="tab active" onclick="switchTab('latest',this)">🆕 最新追加 <span class="cnt">0</span></button>
+<div class="tab-bar"><button class="tab active" onclick="switchTab('latest',this)">🆕 最新追加 <span class="cnt">1</span></button>
 <button class="tab" onclick="switchTab('keywords',this)" style="--tc:#d97706">🔍 キーワード <span class="cnt">229</span></button>
-<button class="tab" onclick="switchTab('JMR',this)" style="--tc:#993C1D">JMR <span class="cnt">37</span></button>
-<button class="tab" onclick="switchTab('P&M',this)" style="--tc:#72243E">P&M <span class="cnt">162</span></button>
+<button class="tab" onclick="switchTab('JMR',this)" style="--tc:#993C1D">JMR <span class="cnt">38</span></button>
+<button class="tab" onclick="switchTab('P&M',this)" style="--tc:#72243E">P&M <span class="cnt">161</span></button>
 <button class="tab" onclick="switchTab('JCR',this)" style="--tc:#534AB7">JCR <span class="cnt">29</span></button>
 <button class="tab" onclick="switchTab('JCP',this)" style="--tc:#854F0B">JCP <span class="cnt">26</span></button>
 <button class="tab" onclick="switchTab('JM',this)" style="--tc:#0F6E56">JM <span class="cnt">46</span></button>
 </div>
-<main><div id="panel-latest" class="panel active"><div class="empty">今回の実行で追加された論文はありません</div></div><div id="panel-keywords" class="panel"><div class="kw-header">監視中のキーワード: <span class="kwbadge lg">AI</span><span class="kwbadge lg">artificial intelligence</span><span class="kwbadge lg">shared consumption</span><span class="kwbadge lg">joint consumption</span></div>
+<main><div id="panel-latest" class="panel active">
+    <div class="card kw-match">
+      <div class="card-head">
+        <div class="title-row"><span class="jbadge" style="background:#993C1D">JMR</span><a href="https://doi.org/10.1177/00222437261520637" target="_blank" class="title">EXPRESS: End States or Discrepancies: How the Goal-Setting Strategy Influences Consumer Ambition and Marketplace Behavior</a></div>
+        <span class="date">2026-12-17</span>
+      </div>
+      <div class="authors">Sanyoung Hwang, Kwanho Suk, Ayelet Fishbach</div>
+      <div class="kwrow"><span class="kwbadge">AI</span></div>
+      <div class="summaries">
+        <div class="block"><span class="tag">EN</span><p>This research investigates how two numerical goal-setting strategies—end-state goals (specifying a desired final outcome) versus discrepancy goals (specifying a desired change from the current state)—influence consumer ambition and marketplace behavior. Through two field studies and seven additional experiments across educational, weight-management, and financial domains, the authors demonstrate that end-state goals lead consumers to set more ambitious goal levels compared to discrepancy goals. The mechanism underlying this effect is that end-state goals shift attention toward benefits and away from costs of goal pursuit, which both mediates and moderates the relationship between goal-setting strategy and goal level. This research contributes to marketing theory and practice by showing that goal format affects not only goal setting but also downstream consumer decisions, including preference for more intensive programs and improved performance.</p></div>
+        <div class="block"><span class="tag">JA</span><p>本研究は、数値目標の設定方法として「最終状態目標」（例：退職資金を1万ドル貯める）と「差分目標」（例：退職資金を3千ドル増やす）の2種類が消費者の目標設定と市場行動にどのような影響を与えるかを検討している。教育・体重管理企業の顧客を対象とした2つのフィールド研究と、教育・体重管理・金融領域にわたる7つの追加研究を通じて、最終状態目標を設定した消費者は差分目標を設定した消費者よりも野心的な目標水準を採用することが明らかになった。このメカニズムとして、最終状態目標は目標追求のベネフィットに注意を向けさせコストから注意を逸らすことが媒介・調整効果として確認された。本研究は、目標のフレーミングが目標設定のみならず、より集中的なプログラムの選択や高い成果といった下流の消費者行動にも影響することを示し、マーケターと消費者双方に実践的な示唆を提供している。</p></div>
+      </div>
+    </div></div><div id="panel-keywords" class="panel"><div class="kw-header">監視中のキーワード: <span class="kwbadge lg">AI</span><span class="kwbadge lg">artificial intelligence</span><span class="kwbadge lg">shared consumption</span><span class="kwbadge lg">joint consumption</span></div>
     <div class="card kw-match">
       <div class="card-head">
         <div class="title-row"><span class="jbadge" style="background:#993C1D">JMR</span><a href="https://doi.org/10.1177/00222437261520163" target="_blank" class="title">EXPRESS: Policy-Aware Sampling: Prioritizing Consequential Customers for Optimized Targeting Policies</a></div>
@@ -69,6 +81,18 @@ main{max-width:960px;margin:24px auto;padding:0 20px}
       <div class="summaries">
         <div class="block"><span class="tag">EN</span><p>This paper addresses the inefficiency of standard uniform sampling in randomized experiments for customer targeting, proposing a policy-aware sampling strategy that incorporates profit-maximizing objectives into experimental design. The authors introduce Expected Profit Loss (EPL), a criterion that quantifies each customer's learning value based on the financial impact of treatment effect estimation errors, and develop a sequential algorithm prioritizing high-EPL customers. Empirical applications demonstrate that EPL-based sampling improves targeting performance by 5-10% in profit terms compared to standard approaches and achieves comparable outcomes with 30-80% fewer experimental samples. This research contributes to marketing literature by aligning experimental design with downstream business objectives, offering both theoretical guarantees and practical implementation guidance.</p></div>
         <div class="block"><span class="tag">JA</span><p>本論文は、顧客ターゲティングのためのランダム化実験における標準的な均一サンプリングの非効率性に着目し、企業の利益最大化目標を実験設計に組み込む「政策考慮型サンプリング」戦略を提案している。著者らは、処置効果の推定誤差がターゲティング収益性に与える財務的影響を測定する「期待利益損失（EPL）」という基準を導入し、EPLの高い顧客を優先的にサンプリングする逐次アルゴリズムを開発した。実証分析の結果、EPLサンプリングは標準的手法と比較して利益ベースで5〜10%のターゲティング性能向上を達成し、30〜80%少ないサンプル数で同等の成果を実現することが示された。本研究は、実験設計と下流のビジネス目標を整合させることの価値を示し、マーケティング分野における実験設計の最適化に理論的・実践的貢献をもたらしている。</p></div>
+      </div>
+    </div>
+    <div class="card kw-match">
+      <div class="card-head">
+        <div class="title-row"><span class="jbadge" style="background:#993C1D">JMR</span><a href="https://doi.org/10.1177/00222437261520637" target="_blank" class="title">EXPRESS: End States or Discrepancies: How the Goal-Setting Strategy Influences Consumer Ambition and Marketplace Behavior</a></div>
+        <span class="date">2026-12-17</span>
+      </div>
+      <div class="authors">Sanyoung Hwang, Kwanho Suk, Ayelet Fishbach</div>
+      <div class="kwrow"><span class="kwbadge">AI</span></div>
+      <div class="summaries">
+        <div class="block"><span class="tag">EN</span><p>This research investigates how two numerical goal-setting strategies—end-state goals (specifying a desired final outcome) versus discrepancy goals (specifying a desired change from the current state)—influence consumer ambition and marketplace behavior. Through two field studies and seven additional experiments across educational, weight-management, and financial domains, the authors demonstrate that end-state goals lead consumers to set more ambitious goal levels compared to discrepancy goals. The mechanism underlying this effect is that end-state goals shift attention toward benefits and away from costs of goal pursuit, which both mediates and moderates the relationship between goal-setting strategy and goal level. This research contributes to marketing theory and practice by showing that goal format affects not only goal setting but also downstream consumer decisions, including preference for more intensive programs and improved performance.</p></div>
+        <div class="block"><span class="tag">JA</span><p>本研究は、数値目標の設定方法として「最終状態目標」（例：退職資金を1万ドル貯める）と「差分目標」（例：退職資金を3千ドル増やす）の2種類が消費者の目標設定と市場行動にどのような影響を与えるかを検討している。教育・体重管理企業の顧客を対象とした2つのフィールド研究と、教育・体重管理・金融領域にわたる7つの追加研究を通じて、最終状態目標を設定した消費者は差分目標を設定した消費者よりも野心的な目標水準を採用することが明らかになった。このメカニズムとして、最終状態目標は目標追求のベネフィットに注意を向けさせコストから注意を逸らすことが媒介・調整効果として確認された。本研究は、目標のフレーミングが目標設定のみならず、より集中的なプログラムの選択や高い成果といった下流の消費者行動にも影響することを示し、マーケターと消費者双方に実践的な示唆を提供している。</p></div>
       </div>
     </div>
     <div class="card kw-match">
@@ -2794,18 +2818,6 @@ main{max-width:960px;margin:24px auto;padding:0 20px}
         <div class="block"><span class="tag">EN</span><p>This study investigates how the effectiveness of partitioned pricing versus all-inclusive pricing differs depending on whether customers have communal or exchange relationships with brands. Through three experiments, the researchers found that consumers in exchange relationships exhibit lower purchase intentions for partitioned pricing compared to all-inclusive pricing due to more concrete information processing and lower brand trust, while this difference diminishes in communal relationships. The results reveal that perceptions of surcharge fairness mediate the interaction effect between pricing strategy and relationship type on purchase intentions. This research contributes to pricing literature by demonstrating the moderating role of brand-customer relationship types and providing practical guidance for marketers to align pricing strategies with customer relationship contexts.</p></div>
         <div class="block"><span class="tag">JA</span><p>本研究は、分割価格表示と一括価格表示の効果が、ブランドと顧客の関係性（共同的関係vs交換的関係）によってどのように異なるかを検討した。3つの実験を通じて、交換的関係にある消費者は情報をより具体的に処理し、ブランド信頼が低いため、分割価格表示に対して一括価格表示よりも購買意図が低下するが、共同的関係ではこの差が縮小することが明らかになった。また、追加料金の公正性知覚が、価格戦略と関係性タイプの交互作用効果を媒介することが示された。本研究は、ブランドと顧客の関係性タイプが価格戦略の有効性を左右する調整要因であることを実証し、マーケターに対して顧客関係に応じた価格戦略の選択指針を提供する点で貢献している。</p></div>
       </div>
-    </div>
-    <div class="card kw-match">
-      <div class="card-head">
-        <div class="title-row"><span class="jbadge" style="background:#72243E">P&M</span><a href="https://doi.org/10.1002/mar.70150" target="_blank" class="title">Dual Pathways of Loneliness in the Marketplace: Emotional Attachment, Empowerment, and Evaluations of Brand Warmth and Brand Competence</a></div>
-        <span class="date">2026-04-22</span>
-      </div>
-      <div class="authors">Aulona Ulqinaku, Gülen Sarial‐Abi, Selma Kadić‐Maglajlić</div>
-      <div class="kwrow"><span class="kwbadge">AI</span></div>
-      <div class="summaries">
-        <div class="block"><span class="tag">EN</span><p>This research investigates how different types of loneliness affect consumer preferences for warm versus competent brands. Using six studies including a national field study, incentive-aligned choice experiments, longitudinal brand-level panel data, and online experiments, the authors demonstrate that individual loneliness (personal social disconnection) activates agency-restoration motives, leading to preferences for competent brands, while collective loneliness (shared disconnection at the context level) triggers emotional attachment and preferences for warm brands. The key contribution is establishing that loneliness operates through dual pathways depending on the referent level, resolving prior inconsistencies in the literature. Managerially, firms can enhance message effectiveness by matching competence- or warmth-focused communications to observable social contexts.</p></div>
-        <div class="block"><span class="tag">JA</span><p>本研究は、異なるタイプの孤独感が温かさを重視するブランドと能力を重視するブランドへの消費者選好にどのような影響を与えるかを検討した。全国フィールド調査、インセンティブ整合的選択実験、縦断的ブランドパネルデータ、オンライン実験を含む6つの研究を通じて、個人的孤独感（個人の社会的断絶の主観的経験）はエージェンシー回復動機を活性化させ能力重視のブランド選好を高める一方、集合的孤独感（文脈レベルで共有された断絶の顕在化）は情緒的愛着を介して温かさ重視のブランド選好を生むことを実証した。主要な貢献は、孤独感が参照レベルに依存した二重経路で作用することを明らかにし、先行研究の矛盾を解消した点にある。実務的には、企業は観察可能な社会的文脈に応じて能力訴求と温かさ訴求のコミュニケーションを使い分けることでメッセージ効果を向上できる。</p></div>
-      </div>
     </div></div><div id="panel-JMR" class="panel"><div class="journal-title" style="border-left:4px solid #993C1D;padding-left:12px;margin-bottom:16px"><strong>Journal of Marketing Research</strong></div>
     <div class="card kw-match">
       <div class="card-head">
@@ -2817,6 +2829,18 @@ main{max-width:960px;margin:24px auto;padding:0 20px}
       <div class="summaries">
         <div class="block"><span class="tag">EN</span><p>This paper addresses the inefficiency of standard uniform sampling in randomized experiments for customer targeting, proposing a policy-aware sampling strategy that incorporates profit-maximizing objectives into experimental design. The authors introduce Expected Profit Loss (EPL), a criterion that quantifies each customer's learning value based on the financial impact of treatment effect estimation errors, and develop a sequential algorithm prioritizing high-EPL customers. Empirical applications demonstrate that EPL-based sampling improves targeting performance by 5-10% in profit terms compared to standard approaches and achieves comparable outcomes with 30-80% fewer experimental samples. This research contributes to marketing literature by aligning experimental design with downstream business objectives, offering both theoretical guarantees and practical implementation guidance.</p></div>
         <div class="block"><span class="tag">JA</span><p>本論文は、顧客ターゲティングのためのランダム化実験における標準的な均一サンプリングの非効率性に着目し、企業の利益最大化目標を実験設計に組み込む「政策考慮型サンプリング」戦略を提案している。著者らは、処置効果の推定誤差がターゲティング収益性に与える財務的影響を測定する「期待利益損失（EPL）」という基準を導入し、EPLの高い顧客を優先的にサンプリングする逐次アルゴリズムを開発した。実証分析の結果、EPLサンプリングは標準的手法と比較して利益ベースで5〜10%のターゲティング性能向上を達成し、30〜80%少ないサンプル数で同等の成果を実現することが示された。本研究は、実験設計と下流のビジネス目標を整合させることの価値を示し、マーケティング分野における実験設計の最適化に理論的・実践的貢献をもたらしている。</p></div>
+      </div>
+    </div>
+    <div class="card kw-match">
+      <div class="card-head">
+        <div class="title-row"><a href="https://doi.org/10.1177/00222437261520637" target="_blank" class="title">EXPRESS: End States or Discrepancies: How the Goal-Setting Strategy Influences Consumer Ambition and Marketplace Behavior</a></div>
+        <span class="date">2026-12-17</span>
+      </div>
+      <div class="authors">Sanyoung Hwang, Kwanho Suk, Ayelet Fishbach</div>
+      <div class="kwrow"><span class="kwbadge">AI</span></div>
+      <div class="summaries">
+        <div class="block"><span class="tag">EN</span><p>This research investigates how two numerical goal-setting strategies—end-state goals (specifying a desired final outcome) versus discrepancy goals (specifying a desired change from the current state)—influence consumer ambition and marketplace behavior. Through two field studies and seven additional experiments across educational, weight-management, and financial domains, the authors demonstrate that end-state goals lead consumers to set more ambitious goal levels compared to discrepancy goals. The mechanism underlying this effect is that end-state goals shift attention toward benefits and away from costs of goal pursuit, which both mediates and moderates the relationship between goal-setting strategy and goal level. This research contributes to marketing theory and practice by showing that goal format affects not only goal setting but also downstream consumer decisions, including preference for more intensive programs and improved performance.</p></div>
+        <div class="block"><span class="tag">JA</span><p>本研究は、数値目標の設定方法として「最終状態目標」（例：退職資金を1万ドル貯める）と「差分目標」（例：退職資金を3千ドル増やす）の2種類が消費者の目標設定と市場行動にどのような影響を与えるかを検討している。教育・体重管理企業の顧客を対象とした2つのフィールド研究と、教育・体重管理・金融領域にわたる7つの追加研究を通じて、最終状態目標を設定した消費者は差分目標を設定した消費者よりも野心的な目標水準を採用することが明らかになった。このメカニズムとして、最終状態目標は目標追求のベネフィットに注意を向けさせコストから注意を逸らすことが媒介・調整効果として確認された。本研究は、目標のフレーミングが目標設定のみならず、より集中的なプログラムの選択や高い成果といった下流の消費者行動にも影響することを示し、マーケターと消費者双方に実践的な示唆を提供している。</p></div>
       </div>
     </div>
     <div class="card kw-match">
@@ -5181,18 +5205,6 @@ main{max-width:960px;margin:24px auto;padding:0 20px}
       <div class="summaries">
         <div class="block"><span class="tag">EN</span><p>This study investigates how the effectiveness of partitioned pricing versus all-inclusive pricing differs depending on whether customers have communal or exchange relationships with brands. Through three experiments, the researchers found that consumers in exchange relationships exhibit lower purchase intentions for partitioned pricing compared to all-inclusive pricing due to more concrete information processing and lower brand trust, while this difference diminishes in communal relationships. The results reveal that perceptions of surcharge fairness mediate the interaction effect between pricing strategy and relationship type on purchase intentions. This research contributes to pricing literature by demonstrating the moderating role of brand-customer relationship types and providing practical guidance for marketers to align pricing strategies with customer relationship contexts.</p></div>
         <div class="block"><span class="tag">JA</span><p>本研究は、分割価格表示と一括価格表示の効果が、ブランドと顧客の関係性（共同的関係vs交換的関係）によってどのように異なるかを検討した。3つの実験を通じて、交換的関係にある消費者は情報をより具体的に処理し、ブランド信頼が低いため、分割価格表示に対して一括価格表示よりも購買意図が低下するが、共同的関係ではこの差が縮小することが明らかになった。また、追加料金の公正性知覚が、価格戦略と関係性タイプの交互作用効果を媒介することが示された。本研究は、ブランドと顧客の関係性タイプが価格戦略の有効性を左右する調整要因であることを実証し、マーケターに対して顧客関係に応じた価格戦略の選択指針を提供する点で貢献している。</p></div>
-      </div>
-    </div>
-    <div class="card kw-match">
-      <div class="card-head">
-        <div class="title-row"><a href="https://doi.org/10.1002/mar.70150" target="_blank" class="title">Dual Pathways of Loneliness in the Marketplace: Emotional Attachment, Empowerment, and Evaluations of Brand Warmth and Brand Competence</a></div>
-        <span class="date">2026-04-22</span>
-      </div>
-      <div class="authors">Aulona Ulqinaku, Gülen Sarial‐Abi, Selma Kadić‐Maglajlić</div>
-      <div class="kwrow"><span class="kwbadge">AI</span></div>
-      <div class="summaries">
-        <div class="block"><span class="tag">EN</span><p>This research investigates how different types of loneliness affect consumer preferences for warm versus competent brands. Using six studies including a national field study, incentive-aligned choice experiments, longitudinal brand-level panel data, and online experiments, the authors demonstrate that individual loneliness (personal social disconnection) activates agency-restoration motives, leading to preferences for competent brands, while collective loneliness (shared disconnection at the context level) triggers emotional attachment and preferences for warm brands. The key contribution is establishing that loneliness operates through dual pathways depending on the referent level, resolving prior inconsistencies in the literature. Managerially, firms can enhance message effectiveness by matching competence- or warmth-focused communications to observable social contexts.</p></div>
-        <div class="block"><span class="tag">JA</span><p>本研究は、異なるタイプの孤独感が温かさを重視するブランドと能力を重視するブランドへの消費者選好にどのような影響を与えるかを検討した。全国フィールド調査、インセンティブ整合的選択実験、縦断的ブランドパネルデータ、オンライン実験を含む6つの研究を通じて、個人的孤独感（個人の社会的断絶の主観的経験）はエージェンシー回復動機を活性化させ能力重視のブランド選好を高める一方、集合的孤独感（文脈レベルで共有された断絶の顕在化）は情緒的愛着を介して温かさ重視のブランド選好を生むことを実証した。主要な貢献は、孤独感が参照レベルに依存した二重経路で作用することを明らかにし、先行研究の矛盾を解消した点にある。実務的には、企業は観察可能な社会的文脈に応じて能力訴求と温かさ訴求のコミュニケーションを使い分けることでメッセージ効果を向上できる。</p></div>
       </div>
     </div></div><div id="panel-JCR" class="panel"><div class="journal-title" style="border-left:4px solid #534AB7;padding-left:12px;margin-bottom:16px"><strong>Journal of Consumer Research</strong></div>
     <div class="card kw-match">
